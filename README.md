@@ -1,50 +1,77 @@
-# Welcome to your Expo app 👋
+# 🚀 Space Escape Runner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A 2D endless space runner game built using **React Native**, **Expo**, and **TypeScript**.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎮 Features
 
-   ```bash
-   npm install
-   ```
+- 🚀 Spaceship movement
+- ☄️ Random falling asteroids
+- 💥 Collision detection
+- ⭐ Score counter
+- 🔄 Restart game
+- 📱 Responsive mobile UI
+  
+---
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- Expo
+- TypeScript
+- React Hooks (`useState`, `useEffect`)
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📂 Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+Space-Escape-Runner
+│
+├── app
+├── components
+├── assets
+│   └── images
+├── package.json
+├── app.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+Clone the repository
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+git clone https://github.com/pragatiw07-crypto/Space-Escape-Runner.git
+```
 
-## Join the community
+Install dependencies
 
-Join our community of developers creating universal apps.
+```bash
+npm install
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Run the project
+
+```bash
+npx expo start
+---
+
+## 🎯 Future Improvements
+
+- 🏆 Save High Score
+- 🔊 Sound Effects
+- 🌌 Animated Background
+- ☄️ Multiple Asteroids
+- 📱 APK Release
+
+---
+
+## 👩‍💻 Author
+
+**Pragati Wagh**
+
+GitHub: https://github.com/pragatiw07-crypto
